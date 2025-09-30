@@ -1,0 +1,62 @@
+<!doctype html>
+<div class="hero-text">
+<h2>Rostro radiante, piel feliz</h2>
+<p>Descubre nuestra colección de cosméticos naturales, libre de parabenos y con ingredientes eco-amigables.</p>
+<a class="btn" href="#productos">Ver productos</a>
+</div>
+<div class="hero-image" aria-hidden="true">
+<img src="images/producto-1.jpg" alt="Frascos de cosmeticos" />
+</div>
+</div>
+</section>
+
+
+<section id="productos" class="productos container">
+<h3 class="section-title">Productos destacados</h3>
+<div id="productos-grid" class="grid"></div>
+</section>
+
+
+<section id="nosotros" class="container about">
+<h3 class="section-title">Sobre nosotros</h3>
+<p>En Belleza & Co. creemos en la potencia de ingredientes naturales para resaltar la belleza de cada persona. Productos hechos y probados con estándares de calidad.</p>
+</section>
+
+
+<section id="contacto" class="container contacto">
+<h3 class="section-title">Contacto</h3>
+<form id="contact-form" class="form">
+<input type="text" id="nombre" placeholder="Tu nombre" required />
+<input type="email" id="email" placeholder="Tu correo" required />
+<textarea id="mensaje" placeholder="Tu mensaje" rows="4"></textarea>
+<button class="btn" type="submit">Enviar</button>
+</form>
+</section>
+</main>
+
+
+<!-- Modal carrito simple -->
+<aside id="cart-modal" class="cart-modal" aria-hidden="true">
+<div class="cart-panel">
+<button id="close-cart" class="close">✕</button>
+<h4>Tu carrito</h4>
+<div id="cart-items"></div>
+<div class="cart-footer">
+<div class="total">Total: $<span id="cart-total">0.00</span></div>
+<button id="checkout" class="btn">Pagar</button>
+</div>
+</div>
+</aside>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> Belleza & Co. - Todos los derechos reservados.</p>
+</div>
+</footer>
+
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
